@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hgse-calendar//helsinkigse.fi scrape//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HGSE — Information session
+NAME:HGSE — Information session
+X-APPLE-CALENDAR-COLOR:#C5E1A5
+COLOR:palegoldenrod
+X-WR-TIMEZONE:Europe/Helsinki
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Europe/Helsinki
+X-LIC-LOCATION:Europe/Helsinki
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0300
+TZNAME:EEST
+DTSTART:19700329T030000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+TZNAME:EET
+DTSTART:19701025T040000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hgse-20260309-information-session-on-phd-studies-in-economics@helsinkig
+ se.fi
+DTSTAMP:20261204T110356Z
+SEQUENCE:19
+LAST-MODIFIED:20261113T142200Z
+DTSTART;TZID=Europe/Helsinki:20260309T140000
+DTEND;TZID=Europe/Helsinki:20260309T150000
+SUMMARY:Information Session on PhD Studies in Economics
+DESCRIPTION:Series: Information session\nTitle: Information Session on PhD 
+ Studies in Economics\nAbout: Information Session on PhD Studies in Economi
+ cs for Master’s Students\n\nEvent page: https://www.helsinkigse.fi/event
+ s/information-session-on-phd-studies-in-economics
+LOCATION:Seminar room 3-4\, Economicum\, Arkadiankatu 7\, Helsinki
+URL:https://www.helsinkigse.fi/events/information-session-on-phd-studies-in
+ -economics
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hgse-20260316-job-market-information-session@helsinkigse.fi
+DTSTAMP:20261204T110356Z
+SEQUENCE:19
+LAST-MODIFIED:20261113T142200Z
+DTSTART;TZID=Europe/Helsinki:20260316T140000
+DTEND;TZID=Europe/Helsinki:20260316T150000
+SUMMARY:Job market information session
+DESCRIPTION:Series: Information session\nTitle: Job market information sess
+ ion\nAbout: International Academic Job Market Information Session for PhD 
+ Students\n\nEvent page: https://www.helsinkigse.fi/events/job-market-infor
+ mation-session
+LOCATION:Room T003\,  Aalto University BIZ building\, Ekonominaukio 1\, Esp
+ oo
+URL:https://www.helsinkigse.fi/events/job-market-information-session
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hgse-20260326-information-session-on-master-s-studies-in-economics@hels
+ inkigse.fi
+DTSTAMP:20261204T110356Z
+SEQUENCE:19
+LAST-MODIFIED:20261113T142200Z
+DTSTART;TZID=Europe/Helsinki:20260326T160000
+DTEND;TZID=Europe/Helsinki:20260326T170000
+SUMMARY:Information Session on Master's Studies in Economics
+DESCRIPTION:Series: Information session\nTitle: Information Session on Mast
+ er's Studies in Economics\nAbout: Information Session on Master’s Studie
+ s in Economics for Bachelor’s Students\n\nEvent page: https://www.helsin
+ kigse.fi/events/information-session-on-master-s-studies-in-economics
+LOCATION:Lectura hall\, Economicum\, Arkadiankatu 7\, Helsinki
+URL:https://www.helsinkigse.fi/events/information-session-on-master-s-studi
+ es-in-economics
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hgse-20261214-info-session-on-phd-program-in-economics-at-aalto-univers
+ ity-and-helsinki-gse@helsinkigse.fi
+DTSTAMP:20261204T110356Z
+SEQUENCE:1
+LAST-MODIFIED:20261204T110356Z
+DTSTART;TZID=Europe/Helsinki:20261214T160000
+DTEND;TZID=Europe/Helsinki:20261214T171500
+SUMMARY:Info session on PhD program in economics at Aalto University and He
+ lsinki GSE
+DESCRIPTION:Series: Aalto University\nType: Information session\nTitle: Inf
+ o session on PhD program in economics at Aalto University and Helsinki GSE
+ \nAbout: The application periods for Aalto and Hanken’s doctoral program
+ s are opening soon. For those interested in pursuing doctoral studies in e
+ conomics at Aalto University or through Helsinki GSE\, Aalto University wi
+ ll organize an information session to introduce its doctoral studies and a
+ nswer any questions you may have.\nHosts: Kristiina Huttunen & Pauli Murto
+ \n\nOnly the start time is published.\n\nEvent page: https://www.helsinkig
+ se.fi/events/info-session-on-phd-program-in-economics-at-aalto-university-
+ and-helsinki-gse
+LOCATION:BIZ lounge (third floor)\, Aalto Business School building\, Ekonom
+ inaukio 1. Espoo
+URL:https://www.helsinkigse.fi/events/info-session-on-phd-program-in-econom
+ ics-at-aalto-university-and-helsinki-gse
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
